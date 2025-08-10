@@ -1,0 +1,142 @@
+.footer {
+  padding: 3rem 1rem 1.5rem;
+  border-top: 1px solid rgba(107, 114, 128, 0.1);
+  position: relative;
+  z-index: 10;
+  text-align: center;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: center;
+  text-align: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.footer-logo-icon {
+  background-color: #f3f4f6;
+  color: #4b5563;
+}
+
+:root.dark-mode .footer-logo-icon {
+  background-color: #374151;
+  color: #f3f4f6;
+}
+
+.app-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.app-title-light {
+  font-weight: 400;
+}
+
+.footer-tagline {
+  font-size: 0.95rem;
+  color: #6b7280;
+  max-width: 20rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-social-links {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.social-button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  background-color: #f3f4f6;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.social-button:hover {
+  background-color: #e5e7eb;
+  color: #111827;
+  transform: translateY(-2px);
+}
+
+:root.dark-mode .social-button {
+  background-color: #374151;
+  color: #9ca3af;
+}
+
+:root.dark-mode .social-button:hover {
+  background-color: #4b5563;
+  color: #f9fafb;
+}
+
+.footer-copyright {
+  margin-top: 2rem;
+}
+
+.footer-copyright p {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Dark mode styles */
+:root.dark-mode .footer {
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+:root.dark-mode .footer-tagline,
+:root.dark-mode .footer-copyright p {
+  color: #9ca3af;
+}
+
+/* Responsive styling */
+@media (min-width: 768px) {
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 1.5rem;
+  }
+  
+  .footer-brand {
+    align-items: flex-start;
+    text-align: left;
+  }
+  
+  .footer-tagline {
+    text-align: left;
+    margin: 0;
+  }
+}
